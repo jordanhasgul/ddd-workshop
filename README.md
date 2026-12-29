@@ -15,5 +15,5 @@ The board opens as a new FigJam file you can edit and share.
 ## Updating the board
 
 1. Select 'File' > 'Save local copy...'.
-2. Choose the `event-storm` folder.
+2. Choose the `event-storm-workshop` folder.
 3. Select 'Save' then 'Replace'.
