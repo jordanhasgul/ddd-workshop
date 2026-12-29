@@ -1,6 +1,6 @@
 # DDD Workshop
 
-A FigJam board for running a domain-driven design workshop.
+A FigJam board for running an event storm workshop.
 
 ## Opening the board
 
